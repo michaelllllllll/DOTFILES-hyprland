@@ -1,0 +1,130 @@
+/* quiet-killer.rasi — fixed: no white slabs, tighter spacing, readable */
+
+* {
+  bg:      #151311;
+  panel:   #1B1816;
+  panel2:  #26201D;
+
+  text:    #D6D3CF;
+  dim:     #A8A29E;
+
+  accent:  #3A7CA5;
+
+  radius:  14px;
+  pad:     10px;
+
+  font: "JetBrainsMono Nerd Font 12";
+}
+
+configuration {
+  show-icons: true;
+  drun-display-format: "{name}";
+  matching: "fuzzy";
+  hover-select: true;
+}
+
+window {
+  location: center;
+  anchor: center;
+  width: 720px;
+
+  background-color: @bg;
+  border: 2px;
+  border-color: rgba(58, 124, 165, 0.65);
+  border-radius: @radius;
+}
+
+mainbox {
+  padding: @pad;
+  background-color: transparent;
+}
+
+inputbar {
+  padding: 10px 12px;
+  border-radius: 12px;
+
+  background-color: @panel;
+  text-color: @text;
+}
+
+prompt {
+  enabled: true;
+  padding: 0px 10px 0px 4px;
+  text-color: @dim;
+  background-color: transparent;
+}
+
+entry {
+  background-color: transparent;
+  text-color: @text;
+  placeholder: "Type to search…";
+  placeholder-color: @dim;
+}
+
+textbox {
+  background-color: transparent;
+  text-color: @dim;
+}
+
+listview {
+  margin: 10px 0px 0px 0px;
+  lines: 9;
+  fixed-height: true;
+  spacing: 8px;
+
+  background-color: transparent;
+  scrollbar: true;
+}
+
+scrollbar {
+  width: 8px;
+  background-color: transparent;
+}
+
+element {
+  padding: 10px 12px;
+  border-radius: 12px;
+
+  background-color: transparent;
+  text-color: @dim;
+}
+
+element-icon {
+  size: 22px;
+  margin: 0px 10px 0px 0px;
+  background-color: transparent;
+}
+
+element-text {
+  background-color: transparent;
+  text-color: inherit;
+}
+
+element normal.normal {
+  background-color: transparent;
+}
+
+element selected.normal {
+  background-color: @panel2;
+  text-color: @text;
+  border: 1px;
+  border-color: rgba(58, 124, 165, 0.45);
+}
+
+element normal.active {
+  text-color: @accent;
+}
+
+element selected.active {
+  background-color: @panel2;
+  text-color: @accent;
+}
+
+element normal.urgent {
+  text-color: #F7768E;
+}
+
+element selected.urgent {
+  background-color: @panel2;
+  text-color: #F7768E;
+}
